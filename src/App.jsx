@@ -322,7 +322,7 @@ export default function App() {
       <section className="max-w-4xl mx-auto text-center py-16 px-6">
         <h2 className="text-3xl font-bold mb-4">Precio de las clases a domicilio</h2>
         <p className="text-xl">
-          Desde <span className="text-green-600 font-bold">Bs. 100</span> por hora
+          Desde <span className="text-green-600 font-bold">Bs. 70</span> por hora
         </p>
         <p className="text-gray-500 mt-2">
           Descuentos por paquetes mensuales
